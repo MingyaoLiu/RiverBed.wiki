@@ -2,7 +2,7 @@ Improved Agile Project Management.
 
 Riverbed:
 
-1. Find all possible solution.
+1. Find all possible solution first, list in a multiple dimentional graph.
 2. Find shortest path, find best path.
 3. Learn together in initial stage.
 4. Require approval.
