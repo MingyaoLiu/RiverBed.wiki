@@ -29,5 +29,7 @@ Waterfall:
 5. Adding additional feature takes way too long, due to complication with project delivery responsibility across the board.
 
 
+For things like set up project, usually we see people very annoyed with slow loading, frontend require remote backend and waste a lot of time waiting for that, different mobiliser layers and security check, local compiling time, etc. These issue that prevent consistent thought process should be resolved before project start, and it should be taken as high priority and discuss among all devs.
+
 
 
